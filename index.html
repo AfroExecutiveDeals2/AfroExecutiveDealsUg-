@@ -1,37 +1,386 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Afro Executive Deals UG — professional painting services and property solutions in Uganda. Request a painting quote or enquire about property for sale and rent.">
-<meta name="theme-color" content="#111111">
-<title>Afro Executive Deals UG | Painting & Property</title>
-<style>
-:root{--gold:#c9a34a;--gold2:#f0d58b;--black:#111;--ink:#202020;--muted:#686868;--cream:#faf8f2;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{background:#101010;color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid #3a321e}
-.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:12px;min-width:0}.brand img{width:66px;height:58px;object-fit:contain;background:#fff;border-radius:8px}.brand strong{font-size:17px;line-height:1.2;color:var(--gold2)}.brand small{display:block;color:#ddd;font-size:11px;letter-spacing:1.4px}
-nav{display:flex;gap:22px;align-items:center;font-size:14px}nav a:hover{color:var(--gold2)}.nav-cta{background:var(--gold);color:#111;padding:10px 15px;border-radius:5px;font-weight:bold}
-.menu{display:none;background:none;border:1px solid #777;color:#fff;border-radius:5px;padding:8px 11px;font-size:20px}
-.hero{background:linear-gradient(110deg,rgba(0,0,0,.88),rgba(0,0,0,.62)),url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff;padding:94px 0 88px}
-.eyebrow{color:var(--gold2);text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}.hero h1{font-size:clamp(36px,6vw,64px);line-height:1.08;max-width:760px;margin:15px 0}.hero p{max-width:650px;color:#eee;font-size:18px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
-.btn{display:inline-block;padding:13px 20px;border-radius:5px;font-weight:bold;border:1px solid var(--gold);background:var(--gold);color:#111;cursor:pointer}.btn.outline{background:transparent;color:#fff;border-color:#fff}.btn.dark{background:#151515;color:#fff;border-color:#151515}
-section{padding:74px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 36px}.section-head .eyebrow{color:#9a7627}.section-head h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
-.services{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.service{border:1px solid #e8e3d7;border-radius:10px;overflow:hidden;background:#fff;box-shadow:0 8px 25px #0000000a}.service img{width:100%;height:220px;object-fit:cover;display:block}.service-body{padding:25px}.service h3{font-size:24px;margin:0 0 8px}.service p{color:var(--muted);margin:0 0 18px}.service ul{padding-left:19px;color:#555;margin:0 0 20px}
-.band{background:var(--cream)}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:24px;border:1px solid #e9e1ce;border-radius:8px;background:#fff}.feature b{display:block;font-size:18px;margin-bottom:7px}.feature p{color:var(--muted);margin:0;font-size:14px}
-.property-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.property{border:1px solid #e8e8e8;border-radius:9px;overflow:hidden}.property img{width:100%;height:190px;object-fit:cover}.property div{padding:18px}.property h3{margin:0 0 5px}.property p{margin:0;color:var(--muted);font-size:14px}.tag{display:inline-block;background:#f5ecd7;color:#72551b;padding:4px 9px;border-radius:20px;font-size:11px;font-weight:bold;margin-bottom:8px}
-.note{background:#fff8e8;border-left:4px solid var(--gold);padding:14px 16px;color:#65552f;border-radius:4px;margin-top:22px;font-size:14px}
-.quote-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;align-items:start}.quote-info{background:#151515;color:#fff;padding:30px;border-radius:9px}.quote-info h3{font-size:25px;margin:0 0 12px;color:var(--gold2)}.quote-info p{color:#ddd}.quote-info a{color:var(--gold2)}form{background:#fff;border:1px solid #e8e2d5;border-radius:9px;padding:26px;box-shadow:0 8px 25px #00000008}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:13px;font-weight:bold}input,select,textarea{width:100%;padding:12px;border:1px solid #d8d8d8;border-radius:5px;font:inherit;background:#fff}textarea{min-height:110px;resize:vertical}form .btn{width:100%;margin-top:18px;font-size:15px}
-.contact{background:#111;color:#fff;text-align:center}.contact h2{font-size:34px;margin:0 0 8px}.contact p{color:#ddd}.contact .actions{justify-content:center}
-footer{background:#090909;color:#aaa;padding:22px 0;font-size:13px}.footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.whatsapp{position:fixed;right:18px;bottom:18px;z-index:30;background:#20b85a;color:#fff;border-radius:50px;padding:13px 17px;font-weight:bold;box-shadow:0 5px 20px #0003}
-@media(max-width:760px){.nav{flex-wrap:wrap;padding:10px 0}.menu{display:block}nav{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px 0 12px}nav.open{display:flex}nav a{padding:10px 4px;border-top:1px solid #333}.nav-cta{display:inline-block;text-align:center;margin-top:8px}.hero{padding:70px 0}.services,.features,.property-grid,.quote-layout{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.brand strong{font-size:14px}.brand img{width:55px;height:50px}section{padding:55px 0}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Afro Executive Deals UG provides professional painting services and property solutions in Uganda. Request a painting quote or enquire about land, houses and rentals.">
+  <meta name="theme-color" content="#111111">
+  <meta name="google-site-verification" content="ivpskrG8b66k3xPBb_92a5-sPEiE6Xag7jrKvoQ4ix0">
+  <title>Afro Executive Deals UG | Painting & Property Solutions</title>
+
+  <meta property="og:title" content="Afro Executive Deals UG | Painting & Property">
+  <meta property="og:description" content="Professional painting services and property solutions in Uganda.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="logo.png">
+
+  <style>
+    :root {
+      --gold: #c9a34a;
+      --gold-light: #f0d58b;
+      --black: #101010;
+      --ink: #242424;
+      --muted: #686868;
+      --cream: #faf8f2;
+      --white: #fff;
+      --line: #e9e3d6;
+      --green: #20b85a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); line-height: 1.65; }
+    img { max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    .wrap { width: min(1140px, 92%); margin: auto; }
+
+    header { position: sticky; top: 0; z-index: 50; color: #fff; background: #101010; border-bottom: 1px solid #44391f; }
+    .nav { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand img { width: 62px; height: 58px; object-fit: contain; border-radius: 7px; background: #fff; padding: 3px; }
+    .brand-name { color: var(--gold-light); font-size: 17px; font-weight: 800; line-height: 1.2; }
+    .brand-tag { display: block; color: #ddd; font-size: 10px; letter-spacing: 1.6px; margin-top: 4px; }
+    nav { display: flex; align-items: center; gap: 22px; font-size: 14px; }
+    nav a:hover { color: var(--gold-light); }
+    .nav-cta { background: var(--gold); color: #111; padding: 10px 15px; border-radius: 5px; font-weight: 700; }
+    .menu-btn { display: none; border: 1px solid #777; color: #fff; background: transparent; padding: 8px 12px; border-radius: 5px; cursor: pointer; }
+
+    .hero {
+      color: #fff; padding: 100px 0 92px;
+      background: linear-gradient(105deg, rgba(0,0,0,.88), rgba(0,0,0,.58)),
+      url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=85") center/cover;
+    }
+    .eyebrow { color: var(--gold-light); text-transform: uppercase; letter-spacing: 3px; font-size: 12px; font-weight: 800; }
+    .hero h1 { max-width: 790px; margin: 15px 0; font-size: clamp(37px, 6vw, 66px); line-height: 1.08; }
+    .hero p { max-width: 650px; color: #eee; font-size: 18px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 13px 20px; border: 1px solid var(--gold); border-radius: 5px; background: var(--gold); color: #111; font-weight: 800; cursor: pointer; }
+    .btn:hover { filter: brightness(1.06); transform: translateY(-1px); }
+    .btn.outline { background: transparent; color: #fff; border-color: #fff; }
+    .btn.dark { background: #151515; color: #fff; border-color: #151515; }
+
+    section { padding: 76px 0; }
+    .section-head { max-width: 720px; text-align: center; margin: 0 auto 38px; }
+    .section-head .eyebrow { color: #947127; }
+    .section-head h2 { margin: 8px 0 12px; font-size: clamp(28px, 4vw, 42px); line-height: 1.15; }
+    .section-head p { margin: 0; color: var(--muted); }
+    .services { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .service { overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: #fff; box-shadow: 0 8px 25px #0000000a; }
+    .service > img { display: block; width: 100%; height: 235px; object-fit: cover; }
+    .service-body { padding: 26px; }
+    .service h3 { margin: 0 0 8px; font-size: 25px; }
+    .service p { margin: 0 0 16px; color: var(--muted); }
+    .service ul { padding-left: 20px; margin: 0 0 22px; color: #555; }
+
+    .band { background: var(--cream); }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .feature { padding: 24px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+    .feature .symbol { color: #98752c; font-size: 27px; }
+    .feature b { display: block; margin: 7px 0; font-size: 18px; }
+    .feature p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    .property-panel { padding: 30px; border: 1px solid var(--line); border-radius: 10px; background: #fff; text-align: center; }
+    .property-panel h3 { margin: 0 0 8px; font-size: 25px; }
+    .property-panel p { max-width: 680px; margin: 0 auto 20px; color: var(--muted); }
+    .property-types { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0; text-align: left; }
+    .property-type { padding: 18px; border-radius: 8px; background: var(--cream); }
+    .property-type b { display: block; margin-bottom: 4px; }
+    .property-type span { color: var(--muted); font-size: 13px; }
+
+    .quote-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 32px; align-items: start; }
+    .quote-info { padding: 30px; border-radius: 9px; background: #151515; color: #fff; }
+    .quote-info h3 { margin: 0 0 12px; color: var(--gold-light); font-size: 26px; }
+    .quote-info p { color: #ddd; }
+    .quote-info li { margin: 8px 0; color: #eee; }
+    .quote-info a { color: var(--gold-light); }
+    form { padding: 26px; border: 1px solid var(--line); border-radius: 9px; background: #fff; box-shadow: 0 8px 25px #00000008; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    label { font-size: 13px; font-weight: 800; }
+    input, select, textarea { width: 100%; padding: 12px; border: 1px solid #d8d8d8; border-radius: 5px; background: #fff; }
+    textarea { min-height: 115px; resize: vertical; }
+    form .btn { width: 100%; margin-top: 18px; }
+    .form-note { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
+
+    .contact { background: #111; color: #fff; text-align: center; }
+    .contact h2 { margin: 0 0 8px; font-size: clamp(28px, 4vw, 38px); }
+    .contact p { color: #ddd; }
+    .contact .actions { justify-content: center; }
+    footer { padding: 23px 0; background: #080808; color: #aaa; font-size: 13px; }
+    .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    .whatsapp-float { position: fixed; right: 18px; bottom: 18px; z-index: 40; padding: 13px 17px; border-radius: 50px; background: var(--green); color: #fff; font-weight: 800; box-shadow: 0 5px 20px #0003; }
+    .notice { padding: 13px 16px; border-left: 4px solid var(--gold); border-radius: 4px; background: #fff8e8; color: #65552f; font-size: 13px; }
+
+    @media (max-width: 780px) {
+      .nav { flex-wrap: wrap; padding: 10px 0; }
+      .menu-btn { display: block; }
+      nav { display: none; width: 100%; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 0 12px; }
+      nav.open { display: flex; }
+      nav a { padding: 11px 4px; border-top: 1px solid #333; }
+      .nav-cta { display: block; margin-top: 8px; text-align: center; }
+      .hero { padding: 72px 0; }
+      section { padding: 56px 0; }
+      .services, .features, .property-types, .quote-layout { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .brand-name { font-size: 14px; }
+      .brand img { width: 54px; height: 50px; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Afro Executive Deals UG",
+    "description": "Professional painting services and property solutions in Uganda.",
+    "areaServed": "Uganda",
+    "url": "https://jiji.ug/sellerpage-q9qanwDN4Ha9R5HlVg2MTlHU"
+  }
+  </script>
 </head>
 <body>
-<header>
- <div class="wrap nav">
-  <a class="brand" href="#home">
-   <img src="data:image/jpeg;base64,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
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Afro Executive Deals UG home">
+        <img src="logo.png" alt="Afro Executive Deals UG logo"
+             onerror="this.style.display='none';">
+        <span>
+          <span class="brand-name">AFRO EXECUTIVE DEALS UG</span>
+          <span class="brand-tag">PAINTING • PROPERTY • TRUST</span>
+        </span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav id="mainNav">
+        <a href="#home">Home</a>
+        <a href="#services">Our Services</a>
+        <a href="#property">Property</a>
+        <a href="#quote">Get a Quote</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="https://jiji.ug/sellerpage-q9qanwDN4Ha9R5HlVg2MTlHU" target="_blank" rel="noopener">Visit Our Jiji Page</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="eyebrow">Quality service. Executive results.</div>
+        <h1>Transforming Spaces. Connecting You to Property.</h1>
+        <p>Welcome to Afro Executive Deals UG. We bring together professional painting services and property solutions to help you improve your space and find your next opportunity.</p>
+        <div class="actions">
+          <a class="btn" href="#quote">Request a Painting Quote</a>
+          <a class="btn outline" href="#property">Explore Property Services</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">What we do</div>
+          <h2>Our Services</h2>
+          <p>One business, two key services, with a focus on quality, clear communication and dependable customer care.</p>
+        </div>
+        <div class="services">
+          <article class="service">
+            <img src="https://images.unsplash.com/photo-1560185008-b033106af5c3?auto=format&fit=crop&w=1100&q=85" alt="Freshly painted modern interior">
+            <div class="service-body">
+              <h3>Painting & Decoration</h3>
+              <p>Give your home, office or commercial space a clean, refreshed and professional finish.</p>
+              <ul>
+                <li>Interior and exterior painting</li>
+                <li>Residential and commercial projects</li>
+                <li>Colour selection and finishing</li>
+                <li>Repainting and property refresh</li>
+              </ul>
+              <a class="btn dark" href="#quote">Request a Painting Quote</a>
+            </div>
+          </article>
+          <article class="service">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85" alt="Modern residential property">
+            <div class="service-body">
+              <h3>Property Solutions</h3>
+              <p>Enquire about property opportunities and get in touch with us about buying, selling or renting.</p>
+              <ul>
+                <li>Land for sale enquiries</li>
+                <li>Houses and homes for sale</li>
+                <li>Rental property enquiries</li>
+                <li>Property marketing and introductions</li>
+              </ul>
+              <a class="btn dark" href="#property">Make a Property Enquiry</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Why work with us</div>
+          <h2>Service Built Around Your Needs</h2>
+          <p>We aim to make every enquiry straightforward, respectful and easy to follow up.</p>
+        </div>
+        <div class="features">
+          <div class="feature"><div class="symbol">✦</div><b>Professional Approach</b><p>We take time to understand your project or property requirements before discussing the next steps.</p></div>
+          <div class="feature"><div class="symbol">✓</div><b>Clear Communication</b><p>Get clear responses about your enquiry, project details and the information needed to proceed.</p></div>
+          <div class="feature"><div class="symbol">◆</div><b>Convenient Enquiries</b><p>Contact us online or through WhatsApp to start a conversation about our services.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="property">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Property opportunities</div>
+          <h2>Land, Homes & Rentals</h2>
+          <p>Tell us what you are looking for. We can discuss your requirements and share available information.</p>
+        </div>
+        <div class="property-panel">
+          <h3>Looking for property in Uganda?</h3>
+          <p>Contact Afro Executive Deals UG about land, residential houses and rental properties. For current adverts and available offers, visit our seller page.</p>
+          <div class="property-types">
+            <div class="property-type"><b>Land for Sale</b><span>Enquire about location, size, tenure and price.</span></div>
+            <div class="property-type"><b>Homes for Sale</b><span>Discuss houses and residential property opportunities.</span></div>
+            <div class="property-type"><b>Rentals</b><span>Tell us your preferred area, budget and requirements.</span></div>
+          </div>
+          <a class="btn" href="https://jiji.ug/sellerpage-q9qanwDN4Ha9R5HlVg2MTlHU" target="_blank" rel="noopener">View Our Jiji Listings</a>
+          <p class="form-note">Please confirm availability, ownership documents, property details and terms directly before making any payment.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="quote">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Let's talk</div>
+          <h2>Request a Quote or Make an Enquiry</h2>
+          <p>Complete the form and send your request directly to us on WhatsApp.</p>
+        </div>
+        <div class="quote-layout">
+          <aside class="quote-info">
+            <h3>Afro Executive Deals UG</h3>
+            <p>Whether you need painting work or property information, send us a few details and we will be ready to assist.</p>
+            <ul>
+              <li>Painting estimates and project enquiries</li>
+              <li>Land, house and rental enquiries</li>
+              <li>Business and partnership enquiries</li>
+            </ul>
+            <p><a href="https://jiji.ug/sellerpage-q9qanwDN4Ha9R5HlVg2MTlHU" target="_blank" rel="noopener">Visit our Jiji seller page</a></p>
+          </aside>
+
+          <form id="enquiryForm">
+            <div class="form-grid">
+              <div class="field">
+                <label for="customerName">Your name *</label>
+                <input id="customerName" name="name" required placeholder="Enter your name">
+              </div>
+              <div class="field">
+                <label for="customerPhone">Your phone number *</label>
+                <input id="customerPhone" name="phone" type="tel" required placeholder="e.g. 07XX XXX XXX">
+              </div>
+              <div class="field">
+                <label for="serviceType">What do you need? *</label>
+                <select id="serviceType" name="service" required>
+                  <option value="">Choose a service</option>
+                  <option>Painting quotation</option>
+                  <option>Land for sale enquiry</option>
+                  <option>House for sale enquiry</option>
+                  <option>Rental property enquiry</option>
+                  <option>Other business enquiry</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="location">Location / area</label>
+                <input id="location" name="location" placeholder="e.g. Kampala, Wakiso, Entebbe">
+              </div>
+              <div class="field full">
+                <label for="details">Tell us more *</label>
+                <textarea id="details" name="details" required placeholder="Describe your painting project or the property you are looking for."></textarea>
+              </div>
+            </div>
+            <button class="btn" type="submit">Send Enquiry on WhatsApp</button>
+            <p class="form-note">Your message will open in WhatsApp for you to review and send. This form does not store your information on this website.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="eyebrow">Get in touch</div>
+        <h2>Let's Make Your Next Project Happen</h2>
+        <p>Contact Afro Executive Deals UG for painting services and property enquiries in Uganda.</p>
+        <div class="actions">
+          <a class="btn" href="#quote">Send an Enquiry</a>
+          <a class="btn outline" href="https://jiji.ug/sellerpage-q9qanwDN4Ha9R5HlVg2MTlHU" target="_blank" rel="noopener">Visit Jiji Seller Page</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year"></span> Afro Executive Deals UG. All rights reserved.</span>
+      <span>Painting • Property • Uganda</span>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="#quote" aria-label="Send us an enquiry">WhatsApp Us</a>
+
+  <script>
+    /*
+      IMPORTANT: Replace the digits below with your WhatsApp number.
+      Use country code 256 and digits only, with no +, spaces or dashes.
+      Example format: 2567XXXXXXXX
+    */
+    const BUSINESS_WHATSAPP = "256YOURNUMBER";
+
+    const menuBtn = document.getElementById("menuBtn");
+    const mainNav = document.getElementById("mainNav");
+
+    menuBtn.addEventListener("click", () => {
+      const isOpen = mainNav.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      menuBtn.textContent = isOpen ? "✕" : "☰";
+    });
+
+    mainNav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mainNav.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("enquiryForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      if (BUSINESS_WHATSAPP.includes("YOURNUMBER")) {
+        alert("Please add your business WhatsApp number in the website code before using the enquiry form.");
+        return;
+      }
+
+      const name = document.getElementById("customerName").value.trim();
+      const phone = document.getElementById("customerPhone").value.trim();
+      const service = document.getElementById("serviceType").value;
+      const location = document.getElementById("location").value.trim() || "Not specified";
+      const details = document.getElementById("details").value.trim();
+
+      const message =
+        "Hello Afro Executive Deals UG,%0A%0A" +
+        "I would like to make an enquiry.%0A" +
+        "Name: " + encodeURIComponent(name) + "%0A" +
+        "My phone: " + encodeURIComponent(phone) + "%0A" +
+        "Service: " + encodeURIComponent(service) + "%0A" +
+        "Location: " + encodeURIComponent(location) + "%0A" +
+        "Details: " + encodeURIComponent(details);
+
+      window.open("https://wa.me/" + BUSINESS_WHATSAPP + "?text=" + message, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
