@@ -383,4 +383,78 @@
     });
   </script>
 </body>
+<style>
+#latest-work {
+  padding: 60px 20px;
+  background: #111;
+  color: #fff;
+  text-align: center;
+}
+#latest-work h2 {
+  color: #d5b052;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+#latest-work .work-intro {
+  color: #ccc;
+  margin-bottom: 30px;
+}
+.work-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  max-width: 1000px;
+  margin: auto;
+}
+.work-card {
+  background: #202020;
+  border: 1px solid #b99545;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.work-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+.work-card p {
+  padding: 12px;
+  margin: 0;
+  color: #e0bd64;
+}
+@media(max-width:480px) {
+  .work-card img { height: 130px; }
+}
+</style>
+
+<section id="latest-work">
+  <h2>OUR LATEST WORK</h2>
+  <p class="work-intro">
+    See the quality of our painting and property projects.
+  </p>
+
+  <div class="work-gallery">
+    <div class="work-card">
+      <img src="images/work-1.jpg" alt="Painting project">
+      <p>Painting Projects</p>
+    </div>
+
+    <div class="work-card">
+      <img src="images/work-2.jpg" alt="House painting">
+      <p>Exterior Painting</p>
+    </div>
+
+    <div class="work-card">
+      <img src="images/work-3.jpg" alt="Property project">
+      <p>Property Projects</p>
+    </div>
+
+    <div class="work-card">
+      <img src="images/work-4.jpg" alt="Completed renovation">
+      <p>Renovations</p>
+    </div>
+  </div>
+</section>
+</body>
 </html>
